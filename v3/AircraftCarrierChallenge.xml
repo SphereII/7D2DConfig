@@ -1,94 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Servers>
-    <ServerGroup Name="Aircraft Carrier Challenge High Seas V.3" Logo="" Description="Can you escape the Aircraft Carrier?">
-        <Server Name="Aircraft Carrier Challenge High Seas V.3" Logo="">
-            <Description>
-				A mini overhaul mod for Release Ver. 3.1 Stable
+	<ServerGroup Name="Aircraft Carrier Challenge High Seas V.3" Logo="" Description="Can you survive the lockdown, build a UH-60, and escape the Aircraft Carrier?">
+		<Server Name="Aircraft Carrier Challenge High Seas V.3" Logo="">
+			<Description>
+				A mini overhaul survival challenge mod for Release Ver. 3.5 Stable.
 
-				This mod pack was created for a solo or multiplayer challenge onboard a US Ford class carrier by_NAZ redesigned by Devilskut for Release Ver. 3.1 Stable
+				Created for solo or multiplayer play aboard a locked-down US Ford-class Aircraft Carrier (originally by _NAZ, redesigned and expanded by Devilskut for Release Ver. 3.5 Stable).
 
-				Notes about this mini-mod:
-
-				Lootable GOLD Bags
-				Removed non-essential vehicle parts from loot and crafting.
-				Beds, Bedrolls, and land claim block recipes removed.
-				Removed treasure maps from loot.
-				Acid can now be made in the campfire, but a beaker is a required tool. Can also be crafted cheaper in the chem station. Unlocked with Grease Monkey 4.
-				Mod-specific loading screen tips.
-				Localization tweaks (names of those that have tested and completed the challenge).
-				Perk books can now drop from zombies along with magazines. The chance of a perk book increases with the relevant perk points spent, just like skill magazines.
-				Loot tables adjusted accordingly, so certain zombies have a chance to drop certain perk books, just like skill magazines.
-				Removed Better Barter, Daring Adventurer and Charismatic Nature from the intellect skill tree.
-				Number of Dukes/old cash from Businessman/Party Girl is increased, probability increased from 10% to 20%.
-				Increased chance of antibiotics from nurses per perk point spent in Physician, up to a max chance of 35%.
-				Base chance of skill magazines from radiated zombies increased from 10% to 13%.
-				Changed the quest requirements for gathering UH-60 parts to reflect maxed-out Grease Monkey (removed a possible soft-lock)
-				Antibiotics loot probability from nurses now tied to Physician perk.
-				Player placed workstations can be destroyed to move them. (Workstation MUST be empty of all tools, items, and materials or you will loose them.)
-				Pack Mule now gives more additional slots per skill up.
+				WHAT'S NEW and KEY FEATURES (V3.5):
+				- Five Naval Starter Classes: Choose your starting loadout bag—Aviation Ordnanceman, Flight Deck Boss, Air Wing Recon, Catapult Systems Chief, or Hazmat Deck Survivor.
+				- Rebalanced Level 30 Crafting Cap: All 22 crafting skills cap at Level 30 for faster, focused progression without endless magazine grinding.
+				- Naval Rations and Survival Cooking: Boil sea water in a campfire to harvest Sea Salt, grow shipboard Cucumbers, and craft Cucumber Water, Sea-Brined Pickles, Tuna and Pickle Sandwiches, and Salt-Cured Meats.
+				- Custom Zombies and Bosses: Battle Kamikaze Burnt Zombies, Devil's Pup, MicroTech Soldiers, Flippin' Monkey, and custom community-named zombies dropping themed loot bags.
+				- Multi-Stage Naval Questline and Branching Ending: Raid the Army Depot, restore power to the Bridge, assist the USS Arleigh Burke Destroyer (DDG-51), and face a final choice at Trader Joel's outpost.
+				- Radiation Hazards: Watch out for spicy ground radiation and toxic barrels.
+				- Quality-of-Life and Loot Tweaks: Lootable gold bags, perk books drop alongside crafting magazines, pickup/destroyable empty workstations, expanded Pack Mule slots, and Duke-craftable replacement mission orders.
 
 				THE AIRCRAFT CARRIER CHALLENGE:
-				Can you survive and escape the Aircraft Carrier, using nothing but what you can scavenge from the carrier itself?
-				You have one life, one mission, one means of escape.
+				Can you survive and escape the Aircraft Carrier using only what you can scavenge, salvage, and craft aboard the battle group?
+				You have one life, one mission, and one means of escape: gather the parts, reach Level 30 vehicle crafting, and build a UH-60 Helicopter to complete your final mission.
 
-				This challenge places you, a lone hard core survivor, or a group of survivalists, in a menacing aircraft carrier of death incarnate.
-
-				Your only means of escape is to gather everything you need to be able to craft an UH-60 Helicopter to complete your final mission and to reach your settlement.
-
-				A mini overhaul mod for V3.1 Stable. Designed for group or solo play on an AIRCRAFT CARRIER with traders on board and only one means of escape.
-
-				Five (5) custom worlds, one for each biome, so you can choose your starting "difficulty" - Forest, Burnt, Desert, Snow, or the ultimate challenge, Wasteland.
-
-				Custom-edited Aircraft Carrier POI, giving you everything you need to be able to complete your quests.
-
-				Custom questline, guiding you on your way to complete your final mission.
-
+				- Five (5) pre-generated worlds so you can pick your difficulty: Forest, Burnt Forest, Desert, Snow, or the ultimate challenge—Wasteland.
+				- Custom-edited Aircraft Carrier, Bridge, Army Depot, and Destroyer POIs stocked with everything needed to complete the challenge.
+				- Custom questline, challenge tracker, and mod-specific loading screen tips.
 
 				CHALLENGE RULES:
+				1. Stay aboard the Aircraft Carrier and mission ships until you build your UH-60 Helicopter and fly off to complete your final mission.
+				2. The rubble and water around the carrier are SPICY (heavily irradiated) and NOT part of the ship—do not use them to support structures or grow crops.
+				3. You may build bridges off the side of the carrier to reach nearby ships or structures, provided they are self-supported and never touch the ground/seafloor.
+				4. Do NOT mine or dig underneath the Aircraft Carrier.
+				5. Recommended settings: Loot respawn every 5 days (groups) or 7 days (solo), Airdrops OFF, Jar Return set to 0, and Blood Moon Horde every 7 days.
+				6. Set Death Penalty to Permadeath for the true hardcore solo run, or use Injury/Casual penalties for larger squad runs.
 
-				1: You must stay on the Aircraft Carrier until you can build your helicopter and fly off to complete your final mission.
-
-				2: The rubble on the ground around the carrier is SPICY and NOT part of the aircraft carrier, and may NOT be used to support any structures, or to grow any crops,
-				unless you can do this WITHOUT touching it.
-
-				3: You may build bridges off the side of the carrier to reach things, but those bridges must support themselves and cannot touch the ground.
-
-				4: You may NOT mine or dig under the carrier.
-
-				5: All default game settings, unless you want to turn up the difficulty. It's recommended to have loot respawn set to 7 days and turn airdrops OFF.
-
-				6: If you die, the game now has an option to continue for those that want to enjoy longer stays onboard the carrier, However I dont know why?
-
-				7: You must survive until you are able to build an UH-60 Helicopter and complete your final mission and reach your settlement.
-
-				Contributors:
-
-				Additional thanks for permission to use following modlets by their respective creator(s):
-
-
-				Military Blocks						-Author: Cannon_Fodder83,Shrader971
-				0-Score							    -Author: Spherii
-				UH-60                               -Author: Bdubyah
-				Devilskut Zombies					-Author: Devilskut and Mrcavemanttv
-
-				Shout outs and thanks to the mod authors and Hells_Janitor for the Dishong Tower Challenge and allowing usage of their mods and code.
-				Shout outs and thanks to the mod authors, Special CPB Blocks permission by StallionsDen CP Team, SarahAndJeff, TFP. Specter(to Sarahandjeff).
-
-				For full details, check the forum post here: *No post*
+				CONTRIBUTORS and CREDITS:
+				Special thanks for permission to use modlets and assets by their respective creators:
+				- Military Blocks: Cannon_Fodder83, Shrader971
+				- 0-Score: Sphereii
+				- UH-60 Helicopter: Bdubyah
+				- Special thanks to the CompoPack / CPB Team (StallionsDen, SarahAndJeff, Specter, TFP.
 
 				Found a bug or poi stability issue and wish to let us know?  Head to https://github.com/Devilskut/Aircraft-carrier-high-seas-3.0/issues and open an issues ticket.
-
 			</Description>
-           	
-           	<Version>3.1 Stable </Version>
-            <EAC>Disabled</EAC>
+			<Version>3.5 Stable</Version>
+			<EAC>Disabled</EAC>
 			<Discord>https://discord.gg/ePNGymJ3bP</Discord>
-            <Donate></Donate>
-            <DownloadMode>Clone</DownloadMode>
-            <Downloads>
-                <Download>https://github.com/Devilskut/Aircraft-carrier-high-seas-3.0</Download>
-            </Downloads>
-
-        </Server>
-    </ServerGroup>
+			<Donate></Donate>
+			<DownloadMode>Clone</DownloadMode>
+			<Downloads>
+				<Download>https://github.com/Devilskut/Aircraft-carrier-high-seas-3.0</Download>
+			</Downloads>
+		</Server>
+	</ServerGroup>
 </Servers>
